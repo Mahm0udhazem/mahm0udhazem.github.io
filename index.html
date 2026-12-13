@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mahmoud Hazem — software that runs on your machine</title>
+<meta name="description" content="Mahmoud Hazem builds offline-first software: an active-defense tool for Windows, Linux and macOS, and a music remover that keeps the voices. No cloud, no telemetry." />
+<meta name="theme-color" content="#0a0b0c" />
+<link rel="canonical" href="https://mahmoudhazem.dev/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Mahmoud Hazem — software that runs on your machine" />
+<meta property="og:description" content="Offline-first security and audio tools, built to work without an internet connection." />
+<meta property="og:image" content="og.png" />
+<meta property="og:image:alt" content="Mahmoud Hazem, developer" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mahmoud Hazem — software that runs on your machine" />
+<meta name="twitter:description" content="Offline-first security and audio tools, built to work without an internet connection." />
+<meta name="twitter:image" content="og.png" />
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="favicon.svg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#work" data-i18n="a11y.skip">Skip to work</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<canvas id="field" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Mahmoud Hazem — home">
+    <span class="brand-avatar"><span class="brand-mark" aria-hidden="true">MH</span><img src="avatar.png" alt="" width="72" height="72" onerror="this.remove()" /></span>
+    <span class="brand-name">Mahmoud Hazem</span>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#work" data-i18n="nav.work">Work</a>
+    <a href="#inside" data-i18n="nav.inside">Inside</a>
+    <a href="#approach" data-i18n="nav.approach">Approach</a>
+    <a href="#about" data-i18n="nav.about">About</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="Switch language">
+    <span id="lang-label">العربية</span>
+  </button>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Cairo, Egypt · Open to freelance work</span></p>
+      <h1 data-i18n="hero.title">Software that runs on your machine, not someone else's cloud.</h1>
+      <p class="lede" data-i18n="hero.lede">I'm Mahmoud Hazem. I write desktop and browser tools that do not need a server behind them. They run offline, keep no account, and send nothing back.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="#work" data-i18n="hero.cta1">See the work</a>
+        <a class="btn" href="#contact" data-i18n="hero.cta2">Get in touch</a>
+      </div>
+      <dl class="facts">
+        <div><dt data-i18n="hero.fact1k">Shipped</dt><dd data-i18n="hero.fact1v">2 products, 4 platforms</dd></div>
+        <div><dt data-i18n="hero.fact2k">Cloud</dt><dd data-i18n="hero.fact2v">None. No telemetry</dd></div>
+        <div><dt data-i18n="hero.fact3k">Stack</dt><dd data-i18n="hero.fact3v">Python · Rust · JavaScript</dd></div>
+      </dl>
+    </div>
+
+    <figure class="portrait" id="portrait">
+      <span class="portrait-mono" aria-hidden="true">MH</span>
+      <img src="portrait.jpg" alt="Mahmoud Hazem" width="640" height="800" onerror="document.getElementById('portrait').classList.add('is-empty');this.remove();" />
+      <figcaption>
+        <span class="portrait-name">Mahmoud Hazem</span>
+        <span class="portrait-role" data-i18n="hero.role">Developer · Security &amp; audio tools</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Python</span><span>Rust</span><span>YARA</span><span>JavaScript</span><span>QML</span><span>Web Audio</span><span>ONNX Runtime</span><span>Chromium extensions</span><span>Inno Setup</span><span>Windows</span><span>Linux</span><span>macOS</span>
+      <span>Python</span><span>Rust</span><span>YARA</span><span>JavaScript</span><span>QML</span><span>Web Audio</span><span>ONNX Runtime</span><span>Chromium extensions</span><span>Inno Setup</span><span>Windows</span><span>Linux</span><span>macOS</span>
+    </div>
+  </div>
+
+  <section class="section" id="work">
+    <header class="section-head reveal">
+      <span class="section-num">01</span>
+      <h2 data-i18n="work.title">Selected work</h2>
+      <p data-i18n="work.intro">Two products I built from the engine up: the code, the window, the installers, the sites. Both run on the machine they are installed on and keep working with the network cable out.</p>
+    </header>
+
+    <article class="project reveal">
+      <div class="project-side">
+        <span class="project-index">01</span>
+        <span class="project-kind" data-i18n="p1.kind">Security · Desktop</span>
+      </div>
+      <div class="project-body">
+        <h3>TBD</h3>
+        <p class="project-tag" data-i18n="p1.tag">Offline active defense for Windows, Linux and macOS.</p>
+        <p class="project-desc" data-i18n="p1.desc">It watches processes, connections and the files that programs write. Decoy files catch a ransomware encryptor while it works. A score stays a score until you decide what to do with it, and the doing is off until you turn it on. No account, no cloud, no telemetry. The window and the headless service run the same engine, so a 512 MB VPS gets the same checks as a laptop.</p>
+        <ul class="project-list">
+          <li data-i18n="p1.b1">Detection and action are separate. Nothing is killed or quarantined until you switch that on.</li>
+          <li data-i18n="p1.b2">Canaries are compared by SHA-256, not by filename. Where the OS has no file-change events, it sweeps every 30 seconds.</li>
+          <li data-i18n="p1.b3">Firewall rules for Windows, Linux and macOS. One button cuts the machine off the network.</li>
+        </ul>
+        <dl class="stats">
+          <div><dt class="stat-k" data-i18n="p1.s1k">Idle memory</dt><dd class="stat-v">20.9 MB</dd></div>
+          <div><dt class="stat-k" data-i18n="p1.s2k">Idle CPU</dt><dd class="stat-v">0.0%</dd></div>
+          <div><dt class="stat-k" data-i18n="p1.s3k">Scan speed</dt><dd class="stat-v">56.6 MB/s</dd></div>
+          <div><dt class="stat-k" data-i18n="p1.s4k">Tests passing</dt><dd class="stat-v">372</dd></div>
+        </dl>
+        <p class="caption" data-i18n="p1.cap">Numbers from the project's own bench, one core, commit cbef17c. The build fails if idle memory passes 64 MB, idle CPU passes 1%, or scanning drops below 30 MB/s.</p>
+        <dl class="spec">
+          <div><dt data-i18n="spec.platforms">Platforms</dt><dd>Windows · Linux · macOS</dd></div>
+          <div><dt data-i18n="spec.built">Built with</dt><dd>Python · Rust · YARA · QML</dd></div>
+          <div><dt data-i18n="spec.license">License</dt><dd>GPL-3.0</dd></div>
+        </dl>
+        <div class="project-links">
+          <a class="link" href="https://mahm0udhazem.github.io/TBD/" target="_blank" rel="noopener">
+            <span data-i18n="link.site">Project site</span><span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://github.com/Mahm0udhazem/TBD" target="_blank" rel="noopener">
+            <span data-i18n="link.code">Source code</span><span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project reveal">
+      <div class="project-side">
+        <span class="project-index">02</span>
+        <span class="project-kind" data-i18n="p2.kind">Audio · Desktop &amp; browser</span>
+      </div>
+      <div class="project-body">
+        <h3>Voice Left</h3>
+        <p class="project-tag" data-i18n="p2.tag">Takes the music out of a video and keeps the voices.</p>
+        <p class="project-desc" data-i18n="p2.desc">Give it a video file, or press the button on the tab you are watching, and the music goes while the speech stays. A speech model runs in your browser through ONNX Runtime and an AudioWorklet, with a six-frame jitter buffer so a slow frame does not turn into a click. Nothing is uploaded. The extension makes no network requests at all.</p>
+        <ul class="project-list">
+          <li data-i18n="p2.b1">A Windows program for files, and a Chrome extension for the tab you are watching.</li>
+          <li data-i18n="p2.b2">The model runs on your CPU and keeps up with real time on one core.</li>
+          <li data-i18n="p2.b3">It removes everything that is not a voice. It only runs in Chrome so far.</li>
+        </ul>
+        <dl class="stats">
+          <div><dt class="stat-k" data-i18n="p2.s1k">Added by processing</dt><dd class="stat-v">111 ms</dd></div>
+          <div><dt class="stat-k" data-i18n="p2.s2k">Model cost per 10 ms</dt><dd class="stat-v">3.7–6.8 ms</dd></div>
+          <div><dt class="stat-k" data-i18n="p2.s3k">Network requests</dt><dd class="stat-v">0</dd></div>
+        </dl>
+        <p class="caption" data-i18n="p2.cap">Measured on the extension's own pipeline, output lined up against its own input. The full path to the speakers measured 249 ms on a one-core test machine.</p>
+        <dl class="spec">
+          <div><dt data-i18n="spec.platforms">Platforms</dt><dd>Windows · Chrome</dd></div>
+          <div><dt data-i18n="spec.built">Built with</dt><dd>JavaScript · Web Audio · ONNX · Python</dd></div>
+          <div><dt data-i18n="spec.license">License</dt><dd>MIT</dd></div>
+        </dl>
+        <div class="project-links">
+          <a class="link" href="https://mahm0udhazem.github.io/voice-left/" target="_blank" rel="noopener">
+            <span data-i18n="link.site">Project site</span><span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://github.com/Mahm0udhazem/voice-left/releases/latest" target="_blank" rel="noopener">
+            <span data-i18n="link.releases">Downloads</span><span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://github.com/Mahm0udhazem/voice-left" target="_blank" rel="noopener">
+            <span data-i18n="link.code">Source code</span><span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project project-site reveal">
+      <div class="project-side">
+        <span class="project-index">03</span>
+        <span class="project-kind" data-i18n="p3.kind">Web · Static</span>
+      </div>
+      <div class="project-body">
+        <h3 data-i18n="p3.title">The sites behind them</h3>
+        <p class="project-tag" data-i18n="p3.tag">Two product sites, written by hand.</p>
+        <p class="project-desc" data-i18n="p3.desc">Each product has a site I wrote: no framework, no analytics, no cookies, nothing loaded from another domain. The TBD site has a clickable copy of the desktop window. The Voice Left site runs the real model in the page, so you can hear a clip with the music taken out.</p>
+        <dl class="spec">
+          <div><dt data-i18n="spec.built">Built with</dt><dd>HTML · CSS · JavaScript</dd></div>
+          <div><dt data-i18n="spec.hosted">Hosted on</dt><dd>GitHub Pages</dd></div>
+          <div><dt data-i18n="spec.data">Data</dt><dd data-i18n="p3.data">No analytics, no cookies</dd></div>
+        </dl>
+        <div class="project-links">
+          <a class="link" href="https://mahm0udhazem.github.io/TBD/" target="_blank" rel="noopener">
+            <span>TBD site</span><span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link" href="https://mahm0udhazem.github.io/voice-left/" target="_blank" rel="noopener">
+            <span>Voice Left site</span><span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="section" id="inside">
+    <header class="section-head reveal">
+      <span class="section-num">02</span>
+      <h2 data-i18n="inside.title">Inside the build</h2>
+      <p data-i18n="inside.intro">Two decisions that took the longest, drawn the way they run.</p>
+    </header>
+
+    <div class="inside-grid">
+      <article class="inside reveal">
+        <h3 data-i18n="vl.diagram.title">Voice Left, end to end</h3>
+        <div class="diagram-scroll"><svg class="diagram" viewBox="0 0 780 190" role="img" data-i18n-aria="vl.diagram.alt" aria-label="Voice Left pipeline: video or tab, then an AudioWorklet running an STFT, then the speech model through ONNX, then a six-frame jitter buffer, then the speakers. 111 ms added, zero network requests.">
+          <defs>
+            <marker id="arw" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0 0 L8 4 L0 8 z" fill="#8b9096" />
+            </marker>
+          </defs>
+          <text x="0" y="16" class="t-accent">all of this runs on your machine</text>
+          <g>
+            <rect class="box" x="0" y="34" width="136" height="54" rx="10" />
+            <text x="14" y="57" class="t-title">video / tab</text>
+            <text x="14" y="73" class="t-sub">file or live tab</text>
+          </g>
+          <line class="wire" x1="136" y1="61" x2="150" y2="61" marker-end="url(#arw)" />
+          <g>
+            <rect class="box" x="152" y="34" width="136" height="54" rx="10" />
+            <text x="166" y="57" class="t-title">AudioWorklet</text>
+            <text x="166" y="73" class="t-sub">STFT · Bluestein</text>
+          </g>
+          <line class="wire" x1="288" y1="61" x2="302" y2="61" marker-end="url(#arw)" />
+          <g>
+            <rect class="box-accent" x="304" y="34" width="136" height="54" rx="10" />
+            <text x="318" y="57" class="t-title">speech model</text>
+            <text x="318" y="73" class="t-sub">ONNX · on CPU</text>
+          </g>
+          <line class="wire" x1="440" y1="61" x2="454" y2="61" marker-end="url(#arw)" />
+          <g>
+            <rect class="box" x="456" y="34" width="136" height="54" rx="10" />
+            <text x="470" y="57" class="t-title">jitter buffer</text>
+            <text x="470" y="73" class="t-sub">6 frames</text>
+          </g>
+          <line class="wire" x1="592" y1="61" x2="606" y2="61" marker-end="url(#arw)" />
+          <g>
+            <rect class="box" x="608" y="34" width="136" height="54" rx="10" />
+            <text x="622" y="57" class="t-title">speakers</text>
+            <text x="622" y="73" class="t-sub">voice only</text>
+          </g>
+          <line class="dash" x1="0" y1="126" x2="744" y2="126" />
+          <line class="wire" x1="0" y1="119" x2="0" y2="133" />
+          <line class="wire" x1="744" y1="119" x2="744" y2="133" />
+          <text x="0" y="152" class="t-accent">111 ms added by the pipeline</text>
+          <text x="744" y="152" class="t-sub" text-anchor="end">0 network requests, ever</text>
+          <text x="0" y="176" class="t-sub">the model is the only heavy part: 3.7–6.8 ms of work for every 10 ms of audio, single-threaded</text>
+        </svg></div>
+        <p data-i18n="vl.diagram.cap">All of this runs on the machine in front of you. The model is the only expensive part: 3.7 to 6.8 ms of work for every 10 ms of audio, on one core.</p>
+      </article>
+
+      <article class="inside reveal">
+        <h3 data-i18n="tbd.diagram.title">TBD, from signal to action</h3>
+        <div class="diagram-scroll"><svg class="diagram" viewBox="0 0 780 290" role="img" data-i18n-aria="tbd.diagram.alt" aria-label="TBD engine: process, connection and persistence checks, a file guard and canaries feed a scoring step that takes no action, then an act step that is off by default and drives firewall rules or network isolation.">
+          <g>
+            <rect class="box" x="0" y="18" width="210" height="34" rx="8" />
+            <text x="14" y="39" class="t-title">process checks</text>
+          </g>
+          <g>
+            <rect class="box" x="0" y="62" width="210" height="34" rx="8" />
+            <text x="14" y="83" class="t-title">connection checks</text>
+          </g>
+          <g>
+            <rect class="box" x="0" y="106" width="210" height="34" rx="8" />
+            <text x="14" y="127" class="t-title">persistence</text>
+          </g>
+          <g>
+            <rect class="box" x="0" y="150" width="210" height="34" rx="8" />
+            <text x="14" y="171" class="t-title">file guard</text>
+          </g>
+          <g>
+            <rect class="box" x="0" y="194" width="210" height="34" rx="8" />
+            <text x="14" y="215" class="t-title">canaries · SHA-256</text>
+          </g>
+
+          <line class="wire" x1="210" y1="35" x2="240" y2="35" />
+          <line class="wire" x1="210" y1="79" x2="240" y2="79" />
+          <line class="wire" x1="210" y1="123" x2="240" y2="123" />
+          <line class="wire" x1="210" y1="167" x2="240" y2="167" />
+          <line class="wire" x1="210" y1="211" x2="240" y2="211" />
+          <line class="wire" x1="240" y1="35" x2="240" y2="211" />
+          <line class="wire-accent" x1="240" y1="123" x2="266" y2="123" marker-end="url(#arw)" />
+
+          <g>
+            <rect class="box" x="270" y="70" width="150" height="106" rx="10" />
+            <text x="284" y="112" class="t-title">score</text>
+            <text x="284" y="130" class="t-sub">nothing happens</text>
+            <text x="284" y="146" class="t-sub">here yet</text>
+          </g>
+
+          <line class="wire-accent" x1="420" y1="123" x2="486" y2="123" marker-end="url(#arw)" />
+
+          <g>
+            <rect class="box-accent" x="488" y="70" width="256" height="106" rx="10" />
+            <text x="502" y="112" class="t-title">act on it</text>
+            <text x="502" y="130" class="t-sub">off by default</text>
+            <text x="502" y="148" class="t-sub">you turn it on, per rule</text>
+          </g>
+
+          <text x="0" y="256" class="t-sub">firewall backends: PowerShell NetSecurity · iptables TBD-IN / TBD-OUT · pf anchor</text>
+          <text x="0" y="274" class="t-sub">one button isolates the machine, and TBD only ever touches rules it created</text>
+        </svg></div>
+        <p data-i18n="tbd.diagram.cap">Scoring and acting are separate steps, and acting is off by default. One false positive that kills a production process costs more than the threat it guessed at.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="approach">
+    <header class="section-head reveal">
+      <span class="section-num">03</span>
+      <h2 data-i18n="approach.title">How I build</h2>
+      <p data-i18n="approach.intro">Three rules I keep to.</p>
+    </header>
+    <div class="principles">
+      <article class="principle reveal">
+        <h3 data-i18n="ap1.title">Local first</h3>
+        <p data-i18n="ap1.body">If a feature needs a server, I look for another way to build it. Both products do their work on the device, with no account and nothing sent back to me.</p>
+      </article>
+      <article class="principle reveal">
+        <h3 data-i18n="ap2.title">Cross-platform by default</h3>
+        <p data-i18n="ap2.body">Same behaviour on Windows, Linux and macOS, and an installer that does not scare people. One codebase, real builds for each system, no platform left as "coming soon".</p>
+      </article>
+      <article class="principle reveal">
+        <h3 data-i18n="ap3.title">Measured, not claimed</h3>
+        <p data-i18n="ap3.body">Latency, memory and detection rates get measured on real files, and the number goes where anyone can check it. If I cannot measure it, it does not go on the page.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <header class="section-head reveal">
+      <span class="section-num">04</span>
+      <h2 data-i18n="about.title">About</h2>
+    </header>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p data-i18n="about.p1">I'm Mahmoud, a developer in Cairo. I learned by building the tools I wanted: a way to pull music out of a video without uploading it, and a way to give a normal computer a chance against ransomware without a subscription.</p>
+        <p data-i18n="about.p2">Most of what I know came from shipping my own tools, breaking them and fixing them. Python and Rust where the work has to be fast and close to the system. JavaScript where it has to run in a browser.</p>
+        <p data-i18n="about.p3">Most of what I build starts as a tool I could not find: runs offline, installs in one step, never asks for an account.</p>
+        <div class="about-meta">
+          <div><span class="meta-k" data-i18n="about.langs">Languages</span><span class="meta-v" data-i18n="about.langsval">Arabic (native) · English (working)</span></div>
+          <div><span class="meta-k" data-i18n="about.based">Based in</span><span class="meta-v" data-i18n="about.basedval">Cairo, Egypt · working remotely</span></div>
+        </div>
+      </div>
+      <aside class="toolbox reveal">
+        <h3 data-i18n="about.toolbox">Toolbox</h3>
+        <div class="tool-group">
+          <h4 data-i18n="tool.security">Security</h4>
+          <ul class="chips"><li>Python</li><li>Rust</li><li>YARA</li><li>iptables · pf · NetSecurity</li></ul>
+        </div>
+        <div class="tool-group">
+          <h4 data-i18n="tool.audio">Audio &amp; media</h4>
+          <ul class="chips"><li>Web Audio</li><li>ONNX Runtime</li><li>STFT / DSP</li></ul>
+        </div>
+        <div class="tool-group">
+          <h4 data-i18n="tool.desktop">Desktop</h4>
+          <ul class="chips"><li>Qt / QML</li><li>Inno Setup</li><li>Windows · Linux · macOS</li></ul>
+        </div>
+        <div class="tool-group">
+          <h4 data-i18n="tool.web">Web</h4>
+          <ul class="chips"><li>JavaScript</li><li>HTML · CSS</li><li>Chromium extensions</li><li>GitHub Pages</li></ul>
+        </div>
+        <p class="toolbox-note" data-i18n="about.toolboxnote">Tools I use because they fit the job, not because they are on a list.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <header class="section-head reveal">
+      <span class="section-num">05</span>
+      <h2 data-i18n="contact.title">Let's build something</h2>
+      <p data-i18n="contact.intro">I take freelance work: desktop apps, browser extensions, security tools, and anything that has to run offline. Tell me what you need and I'll say whether I can build it.</p>
+    </header>
+    <div class="contact-panel reveal">
+      <div class="contact-actions">
+        <a class="btn btn-solid btn-lg" href="mailto:hoda01096332478@gmail.com" data-i18n="contact.email">Send an email</a>
+        <button class="btn btn-lg" id="copy" type="button" data-copy="hoda01096332478@gmail.com" data-i18n="contact.copy">Copy my address</button>
+      </div>
+      <ul class="contact-links">
+        <li><a href="https://github.com/Mahm0udhazem" target="_blank" rel="noopener">GitHub <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.linkedin.com/in/mahmoud-hazem-098243366/" target="_blank" rel="noopener">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li class="contact-mail"><a href="mailto:hoda01096332478@gmail.com">hoda01096332478@gmail.com</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span id="year">2026</span> Mahmoud Hazem</span>
+  <span class="footer-note" data-i18n="footer.note">Hand-written HTML and CSS. No framework, no trackers.</span>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js" defer></script>
+</body>
+</html>
