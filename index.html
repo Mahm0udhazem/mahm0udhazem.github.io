@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Mahmoud Hazem · software that runs on your machine</title>
+<title>Mahmoud Hazem — software that runs on your machine</title>
 <meta name="description" content="Mahmoud Hazem builds offline-first software: an active-defense tool for Windows, Linux and macOS, and a music remover that keeps the voices. No cloud, no telemetry." />
-<meta name="theme-color" content="#f5f3ee" />
+<meta name="theme-color" content="#0a0b0c" />
 <link rel="canonical" href="https://mahmoudhazem.dev/" />
 
 <meta property="og:type" content="website" />
@@ -21,10 +21,15 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="favicon.svg" />
 
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 <a class="skip" href="#work" data-i18n="a11y.skip">Skip to work</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<canvas id="field" aria-hidden="true"></canvas>
 
 <header class="nav" id="nav">
   <a class="brand" href="#top" aria-label="Mahmoud Hazem — home">
@@ -47,8 +52,8 @@
 
   <section class="hero">
     <div class="hero-copy">
-      <p class="eyebrow"><span data-i18n="hero.eyebrow">Cairo, Egypt · Open to freelance work</span></p>
-      <h1 data-i18n="hero.title">Software that runs on your machine.</h1>
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Cairo, Egypt · Open to freelance work</span></p>
+      <h1 data-i18n="hero.title">Software that runs on your machine, not someone else's cloud.</h1>
       <p class="lede" data-i18n="hero.lede">I'm Mahmoud Hazem. I write desktop and browser tools that do not need a server behind them. They run offline, keep no account, and send nothing back.</p>
       <div class="actions">
         <a class="btn btn-solid" href="#work" data-i18n="hero.cta1">See the work</a>
@@ -71,6 +76,12 @@
     </figure>
   </section>
 
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Python</span><span>Rust</span><span>YARA</span><span>JavaScript</span><span>QML</span><span>Web Audio</span><span>ONNX Runtime</span><span>Chromium extensions</span><span>Inno Setup</span><span>Windows</span><span>Linux</span><span>macOS</span>
+      <span>Python</span><span>Rust</span><span>YARA</span><span>JavaScript</span><span>QML</span><span>Web Audio</span><span>ONNX Runtime</span><span>Chromium extensions</span><span>Inno Setup</span><span>Windows</span><span>Linux</span><span>macOS</span>
+    </div>
+  </div>
 
   <section class="section" id="work">
     <header class="section-head reveal">
@@ -309,7 +320,7 @@
         <p data-i18n="ap2.body">Same behaviour on Windows, Linux and macOS, and an installer that does not scare people. One codebase, real builds for each system, no platform left as "coming soon".</p>
       </article>
       <article class="principle reveal">
-        <h3 data-i18n="ap3.title">Measured</h3>
+        <h3 data-i18n="ap3.title">Measured, not claimed</h3>
         <p data-i18n="ap3.body">Latency, memory and detection rates get measured on real files, and the number goes where anyone can check it. If I cannot measure it, it does not go on the page.</p>
       </article>
     </div>
@@ -356,7 +367,7 @@
   <section class="section contact" id="contact">
     <header class="section-head reveal">
       <span class="section-num">05</span>
-      <h2 data-i18n="contact.title">Tell me what you need</h2>
+      <h2 data-i18n="contact.title">Let's build something</h2>
       <p data-i18n="contact.intro">I take freelance work: desktop apps, browser extensions, security tools, and anything that has to run offline. Tell me what you need and I'll say whether I can build it.</p>
     </header>
     <div class="contact-panel reveal">
